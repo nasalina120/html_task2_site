@@ -129,9 +129,9 @@ img {
     width: 50%;
     vertical-align: top;
     padding: 35px;
-     min-height: 350px; 
+    min-height: 350px;
 
-   
+
 
 }
 
@@ -145,11 +145,10 @@ img {
 
 
 footer {
-  
-     padding: 55px;
+
+    padding: 25px;
     background: #000;
     color: #fff;
-    column-count: 2; 
+    column-count: 2;
 
 }
-
