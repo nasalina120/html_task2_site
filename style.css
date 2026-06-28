@@ -8,12 +8,12 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-        line-height: 1.5;
+    line-height: 1.5;
 }
 
 header {
     background-image: url(Image/bg.png);
-    background-color: #333;
+    background-color: #0112ff;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -30,20 +30,20 @@ h1 {
     font-size: 35.2px;
 }
 
- h2 {
- 
-   padding: 26.4px 0;
-    font-size: 26.5px;
- }
+h2 {
 
- h3{
-  padding: 20px 0;
-  font-size: 20.5px;
- }
+    padding: 26.4px 0;
+    font-size: 26.5px;
+}
+
+h3 {
+    padding: 20px 0;
+    font-size: 20.5px;
+}
 
 
 p {
-    padding: 17.6px 0px 17.6px;
+    padding: 17.6px 0px;
     font-size: 17.6px;
 }
 
@@ -57,18 +57,46 @@ button {
 }
 
 
- .web_app {
-   background-color: #eaeaea;
+.web_app {
+    background-color: #eaeaea;
 
- }
-
-.web_app_class{
-      padding: 0px 26.6px; 
 }
-.text-columns{
- 
-  column-count: 2;
-  max-width: 800px; 
-  margin: 0px auto; 
-  padding-bottom: 35.2px;
- }
+
+.web_app_class {
+    padding: 0px 26.6px;
+}
+
+.text-columns {
+
+    column-count: 2;
+    max-width: 800px;
+    margin: 0px auto;
+    padding-bottom: 35.2px;
+}
+
+
+.three_foto {
+    background-color: #2a2a2a;
+    padding: 35px 17px;
+}
+
+.card-one,
+.card-two,
+.card-three {
+    background-color: #ffffff;
+    display: inline-block;
+    margin-right: 20px;
+    padding: 0px 0px 24px;
+    width: 25%;
+    vertical-align: top;
+
+}
+
+.three_foto p {
+    padding: 26px;
+}
+
+img {
+    width: 100%;
+
+}
