@@ -129,7 +129,9 @@ img {
     width: 50%;
     vertical-align: top;
     padding: 35px;
-    min-height: 290px;
+     min-height: 350px; 
+
+   
 
 }
 
@@ -140,3 +142,14 @@ img {
     margin-top: 15px;
     text-decoration: none;
 }
+
+
+footer {
+  
+     padding: 55px;
+    background: #000;
+    color: #fff;
+    column-count: 2; 
+
+}
+
