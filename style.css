@@ -107,3 +107,36 @@ img {
     background-color: #ffffff;
     padding: 35px;
 }
+
+
+.contact_about {
+    font-size: 0px;
+    color: white;
+}
+
+.contact {
+    background-color: #2690d4;
+}
+
+.about {
+    background-color: #333;
+
+}
+
+.about,
+.contact {
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+    padding: 35px;
+    min-height: 290px;
+
+}
+
+.contact a {
+    display: inline-block;
+    font-size: 17.5px;
+    color: white;
+    margin-top: 15px;
+    text-decoration: none;
+}
