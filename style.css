@@ -90,6 +90,7 @@ button {
     width: 25%;
     vertical-align: top;
 
+
 }
 
 .three_foto p {
@@ -99,4 +100,10 @@ button {
 img {
     width: 100%;
 
+}
+
+
+.we_h {
+    background-color: #ffffff;
+    padding: 35px;
 }
