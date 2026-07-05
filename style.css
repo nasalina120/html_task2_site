@@ -1,154 +1,139 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  line-height: 1.5;
 }
 
 header {
-    background-image: url(Image/bg.png);
-    background-color: #0112ff;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    color: white;
-    min-height: 450px;
-    text-align: center;
-    padding: 80px 20px;
+  background-image: url(Image/bg.png);
+  background-color: #0112ff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  min-height: 450px;
+  text-align: center;
+  padding: 80px 20px;
 }
 
-
-
 h1 {
-    padding: 100px 0 0;
-    font-size: 35.2px;
+  padding: 100px 0 0;
+  font-size: 35.2px;
 }
 
 h2 {
-
-    padding: 26.4px 0;
-    font-size: 26.5px;
+  padding: 26.4px 0;
+  font-size: 26.5px;
 }
 
 h3 {
-    padding: 20px 0;
-    font-size: 20.5px;
+  padding: 20px 0;
+  font-size: 20.5px;
 }
-
 
 p {
-    padding: 17.6px 0px;
-    font-size: 17.6px;
+  padding: 17.6px 0px;
+  font-size: 17.6px;
 }
-
 
 button {
-    background-color: #333333;
-    color: white;
-    padding: 17.6px 35.2px;
-    border: 0.8px solid #666;
-    margin: 8.8px 0 8.8px;
+  background-color: #333333;
+  color: white;
+  padding: 17.6px 35.2px;
+  border: 0.8px solid #666;
+  margin: 8.8px 0 8.8px;
 }
 
-
 .web_app {
-    background-color: #eaeaea;
-
+  background-color: #eaeaea;
 }
 
 .web_app_class {
-    padding: 0px 26.6px;
+  padding: 0px 26.6px;
 }
 
 .text-columns {
-
-    column-count: 2;
-    max-width: 800px;
-    margin: 0px auto;
-    padding-bottom: 35.2px;
+  column-count: 2;
+  max-width: 800px;
+  margin: 0px auto;
+  padding-bottom: 35.2px;
 }
 
-
 .three_foto {
-    background-color: #2a2a2a;
-    padding: 35px 17px;
+  background-color: #2a2a2a;
+  padding: 35px 17px;
 }
 
 .card-one,
 .card-two,
 .card-three {
-    background-color: #ffffff;
-    display: inline-block;
-    margin-right: 20px;
-    padding: 0px 0px 24px;
-    width: 25%;
-    vertical-align: top;
-
-
+  background-color: #ffffff;
+  display: inline-block;
+  margin-right: 20px;
+  padding: 0px 0px 24px;
+  width: 25%;
+  vertical-align: top;
 }
 
 .three_foto p {
-    padding: 26px;
+  padding: 26px;
 }
 
 img {
-    width: 100%;
-
+  width: 100%;
 }
-
 
 .we_h {
-    background-color: #ffffff;
-    padding: 35px;
+  background-color: #ffffff;
+  padding: 35px;
 }
 
-
 .contact_about {
-    font-size: 0px;
-    color: white;
+  font-size: 0px;
+  color: white;
 }
 
 .contact {
-    background-color: #2690d4;
+  background-color: #2690d4;
 }
 
 .about {
-    background-color: #333;
-
+  background-color: #333;
 }
 
 .about,
 .contact {
-    display: inline-block;
-    width: 50%;
-    vertical-align: top;
-    padding: 35px;
-    min-height: 350px;
-
-
-
+  display: inline-block;
+  width: 50%;
+  vertical-align: top;
+  padding: 35px;
+  min-height: 350px;
 }
 
 .contact a {
-    display: inline-block;
-    font-size: 17.5px;
-    color: white;
-    margin-top: 15px;
-    text-decoration: none;
+  display: inline-block;
+  font-size: 17.5px;
+  color: white;
+  margin-top: 15px;
+  text-decoration: none;
 }
 
-
 footer {
+  padding: 25px;
+  background: #000;
+  color: #fff;
+  font-size: 0;
+}
 
-    padding: 25px;
-    background: #000;
-    color: #fff;
-    column-count: 2;
-
+.footer-col {
+  display: inline-block;
+  width: 50%;
+  vertical-align: top;
+  font-size: 16px;
 }
